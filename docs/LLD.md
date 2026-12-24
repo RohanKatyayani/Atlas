@@ -1,6 +1,9 @@
 # Atlas: Low Level Design
 
-Author: Rohan Katyayani. Started 25 October 2026.
+Author: Rohan Katyayani. Last updated 25 December 2026.
+
+For the big picture first, read the [High Level Design](HLD.md). This document holds the
+detail: tool contracts, orchestration, safety controls and evals.
 
 ## 1. Overview
 

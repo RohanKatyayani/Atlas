@@ -4,7 +4,7 @@
 coordinator queries your mail, calendar, documents and a credit risk model in parallel,
 then answers with every claim cited to its source.
 
-> Status: in active development since 25 October 2026. Coming soon.
+> Status: design complete, build starting soon. Last updated 25 December 2026.
 
 ## What it shows
 
@@ -23,7 +23,16 @@ then answers with every claim cited to its source.
 
 ![Atlas architecture](docs/img/architecture.png)
 
-Full design: [docs/LLD.md](docs/LLD.md)
+## Documentation
+
+| Document | What it covers |
+| --- | --- |
+| [High Level Design](docs/HLD.md) | The problem, building blocks, request flow and key decisions |
+| [Low Level Design](docs/LLD.md) | Tool contracts, orchestration detail, safety controls, evals |
+| [Architecture decisions](docs/adr/) | Why each major choice was made, and what it costs |
+| [Threat model](docs/THREAT_MODEL.md) | Assets, trust boundaries, threats and controls |
+| [Development setup](docs/SETUP.md) | Getting the project running locally, for free |
+| [Glossary](docs/GLOSSARY.md) | Plain-English definitions of every term used |
 
 ## Stack
 
